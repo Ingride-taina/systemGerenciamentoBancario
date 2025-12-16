@@ -1,0 +1,55 @@
+public class Cliente {
+    private String cpf;
+    private String nome;
+    private String telefone;
+    private String email;
+
+    public String getCpf() {
+        return cpf;
+    }
+
+    public void setCpf(String cpf) {
+        this.cpf = cpf;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public String getTelefone() {
+        return telefone;
+    }
+
+    public void setTelefone(String telefone) {
+        this.telefone = telefone;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public Cliente (String cpf, String nome, String telefone, String email){
+        this.cpf=cpf;
+        this.nome=nome;
+        this.telefone=telefone;
+        this.email=email;
+    }
+
+    public boolean validaLogin (Cliente cliente) {
+        if (cpf.isEmpty() || telefone.isEmpty()
+                || telefone == null || cpf== null) {
+            System.out.println("CPF e telefone não podem ser vazios");
+            return false;
+        }
+        return true;
+    }
+
+}
